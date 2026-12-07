@@ -118,3 +118,68 @@ App.jsx can import these components and pass data/functions through props. Each 
 ## Important limitation
 
 Your current login is a frontend demonstration: passwords are stored in plain text in localStorage. Do not use it for real accounts. Production authentication needs a secure backend and appropriate password hashing/session management. Guest tasks are in React state and are not persisted in your current code.
+
+
+Step 1: Open the folder in Terminal
+If your folder is on your Desktop:
+cd ~/Desktop/fee2
+
+
+If it is somewhere else, type cd  in Terminal, drag the folder into Terminal and press Enter.
+Step 2: Initialize Git
+git init
+
+
+Step 3: Add all files
+git add .
+
+
+Step 4: Commit the files
+git commit -m "Initial commit"
+
+
+Step 5: Connect your GitHub repository
+git remote add origin https://github.com/ravjot-sudo/FEE-II.git
+
+
+Step 6: Push to GitHub
+git branch -M main
+git push -u origin main
+
+
+All commands together
+Terminal commands
+
+ Copy all
+cd ~/Desktop/fee2
+git init
+git add .
+git commit -m "Initial commit"
+git remote add origin https://github.com/ravjot-sudo/FEE-II.git
+git branch -M main
+git push -u origin main
+
+
+
+Whenever you update your project
+You only need these three commands:
+git add .
+git commit -m "Updated project"
+git push
+
+
+Common errors
+Error	Solution
+remote origin already exists	git remote set-url origin https://github.com/ravjot-sudo/FEE-II.git
+failed to push some refs	Check whether your GitHub repository already contains a README or other commits.
+nothing to commit	No new changes to upload.
+No such file or directory	Check your folder path.
+
+Important: If fee2 is a React or Node.js project, add a .gitignore file before running git add .:
+node_modules/
+dist/
+.env
+.env.local
+
+
+This prevents unnecessary packages and private API keys from being uploaded.
